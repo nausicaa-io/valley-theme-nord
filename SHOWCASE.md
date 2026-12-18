@@ -1,9 +1,13 @@
 # Nord
 
-Frosted arctic layers: rounded inset tabs, soft controls, generous reading rhythm, and blue-grey Light and Dark surfaces.
+Arctic calm: polar-night and snow surfaces, a cascade of frost-blue headings, muted aurora accents, its own crisp line icons and bundled IBM Plex type in Light and Dark.
 
-This short clip and the images show Nord in Valley's website workspace preview, in Dark and Light.
+The images show Nord in the Valley app, in Dark and Light, in the viewing and the editing view.
 
-![Nord dark and light preview](gallery/preview.mp4)
+![Nord dark, viewing](gallery/dark/workspace.png)
 
-![Nord workspace](gallery/dark/workspace.png)
+![Nord dark, editing](gallery/dark/editing.png)
+
+![Nord light, viewing](gallery/light/workspace.png)
+
+![Nord light, editing](gallery/light/editing.png)

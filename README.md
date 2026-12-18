@@ -1,6 +1,6 @@
 # Nord
 
-Frosted arctic layers: rounded inset tabs, soft controls, generous reading rhythm, and blue-grey Light and Dark surfaces.
+Arctic calm: polar-night and snow surfaces, a cascade of frost-blue headings, muted aurora accents, its own crisp line icons and bundled IBM Plex type in Light and Dark.
 
 ## Installation
 
@@ -8,6 +8,8 @@ Install this repository through Valley's Themes settings, or download the ZIP fr
 
 ## Package
 
-`manifest.json` defines the theme identity. `theme.css` provides its appearance. Optional `config.json` declares packaged fonts, icons, and media assets. `SHOWCASE.md` contains the Community previews.
+`manifest.json` defines the theme identity. `config.json` declares the bundled fonts and the icon set in `assets/icons/` (every system icon, drawn for this theme). `theme.css` provides its appearance. `SHOWCASE.md` contains the Community previews.
+
+Fonts: IBM Plex Sans and IBM Plex Mono under the SIL Open Font License 1.1; the licence text is in `assets/fonts/`.
 
 Licensed under MIT by nausicaa.
