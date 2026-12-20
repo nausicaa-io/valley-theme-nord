@@ -41,7 +41,7 @@ In editing mode you write in IBM Plex Sans, with code in IBM Plex Mono. Code blo
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week calendar with meetings and personal events laid out as time blocks.">
+  <img src="gallery/light/calendar.png" alt="A week calendar with station rounds, ski tours and aurora watches laid out as time blocks.">
 </picture>
 
 Plugin pages, sidebars and controls take the theme's surfaces, type, frost accent and rounded corners, so a plugin such as Calendar sits in the same frame as your notes.

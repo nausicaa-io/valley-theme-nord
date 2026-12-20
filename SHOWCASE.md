@@ -16,7 +16,7 @@ In editing mode you write in IBM Plex Sans, with code in IBM Plex Mono. Code blo
 
 ## Plugins in polar night and snow
 
-![A week calendar with meetings and personal events laid out as time blocks.](gallery/dark/calendar.png)
+![A week calendar with station rounds, ski tours and aurora watches laid out as time blocks.](gallery/dark/calendar.png)
 
 Plugin pages, sidebars and controls take the theme's surfaces, type, frost accent and rounded corners, so a plugin such as Calendar sits in the same frame as your notes.
 
