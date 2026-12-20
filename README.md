@@ -49,8 +49,8 @@ Plugin pages, sidebars and controls take the theme's surfaces, type, frost accen
 ## Snow by day, polar night after dark
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with the Nord theme selected in Light and Dark.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
 Dark sets your notes on polar-night blue-grey with a pale frost accent. Light is a snow surface with a deeper fjord blue, drawn for daylight rather than inverted from Dark. Nord follows the app's Light/Dark appearance, which you switch in the status bar, and its own icons show throughout the app, the Settings navigation included.

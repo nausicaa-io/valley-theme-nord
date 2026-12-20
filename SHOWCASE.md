@@ -1,5 +1,7 @@
 # Nord
 
+## Calm for long work sessions
+
 Keep long work sessions calm with polar-night and snow surfaces, frost-blue headings, muted aurora accents, crisp line icons and IBM Plex type in Light and Dark.
 
 ![A field-station log in reading view, with a snow-depth table, a checklist and a tip, beside the file tree.](gallery/dark/note.png)
@@ -20,7 +22,7 @@ Plugin pages, sidebars and controls take the theme's surfaces, type, frost accen
 
 ## Snow by day, polar night after dark
 
-![The Themes page in Settings with the Nord theme selected in Light and Dark.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
 Dark sets your notes on polar-night blue-grey with a pale frost accent. Light is a snow surface with a deeper fjord blue, drawn for daylight rather than inverted from Dark. Nord follows the app's Light/Dark appearance, which you switch in the status bar, and its own icons show throughout the app, the Settings navigation included.
 
